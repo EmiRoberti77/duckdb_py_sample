@@ -304,4 +304,5 @@ The future of data analytics is embedded, fast, and SQL-powered – and DuckDB i
 - [Performance Benchmarks](https://duckdb.org/docs/benchmarks)
 - [Community Examples](https://github.com/duckdb/duckdb)
 
-_Ready to revolutionize your data analytics workflow? Start with DuckDB today and experience the future of embedded analytical processing._
+## Author 
+- Emiliano Roberti
